@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:25-11-2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,44 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.Open AutoCAD and set the required units and workspace.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+2.Draw the main rectangular body with dimensions 52 × 40 × 40 mm.
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+3.Draw the front rounded portion using a radius of R16 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
 
-7.	Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+4.Create the central slot of width 18 mm to form the fork-shaped structure.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
 
+5.Draw the circular holes of diameter Ø16 mm on the two fork portions.
+
+
+
+6.Create the rear cylindrical projection with diameter Ø18 mm and the required length.
+
+
+
+7.Use the EXTRUDE, SUBTRACT and UNION commands to complete the 3D model.
+
+
+
+8.Apply the required dimensions and generate the front, top and side views.
+
+
+
+9.Finally, check the model with the given isometric drawing and save the file.
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+<img width="1280" height="897" alt="WhatsApp Image 2026-12-02 at 9 50 31 AM" src="https://github.com/user-attachments/assets/357d2ae0-2737-496c-9cac-5193e609280d" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
